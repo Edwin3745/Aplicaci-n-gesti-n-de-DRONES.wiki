@@ -11,7 +11,7 @@ Sistema de gestión de drones con persistencia en PostgreSQL, siguiendo el patr�
 1. [[Pruebas de Integración]] — Pruebas JUnit contra la base de datos real.
 
 ### Tecnologías utilizadas (Por el momento)
-* Java 17	Lenguaje principal
+* Java 21	Lenguaje principal
 * JavaFX	Interfaz gráfica de usuario
 * PostgreSQL	Motor de base de datos
 * Maven	Gestión de dependencias y build
