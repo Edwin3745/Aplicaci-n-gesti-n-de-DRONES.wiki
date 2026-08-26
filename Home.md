@@ -17,5 +17,3 @@ Sistema de gestión de drones con persistencia en PostgreSQL, siguiendo el patr�
 * Maven	Gestión de dependencias y build
 * JUnit 5	Pruebas de integración
 
-# DIAGRAMA DE CLASES APLICACIÓN DE GESTIÓN DE DRONES
-<img width="599" height="381" alt="diagrama c" src="https://github.com/user-attachments/assets/ed4176cc-0f64-440e-88ee-45c3dc179605" />
