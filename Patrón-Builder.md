@@ -24,16 +24,3 @@ Construir un `Dron` paso a paso, mediante llamadas con nombre, en lugar de un co
 
 Si se agrega un dato nuevo a `Dron` (por ejemplo `numeroSerieMotor`), solo se agrega un método `con...()` más al Builder. El código que ya usa `DronBuilder` para los datos existentes no se rompe, porque cada dato se fija con su propio método y no por posición.
 
----
-
-# Patrón Prototype — Duplicación de Drones
-
-## Ubicación en el proyecto
-
-```
-co.edu.poli.sw2.servicios.DronPrototypeManager
-```
-
-## Objetivo
-
-Permitir duplicar un `Dron` ya existente — o una configuración guardada como plantilla — sin tener que rellenar el formulario de alta desde cero ni conocer los detalles internos del subtipo que se
