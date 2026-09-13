@@ -1,7 +1,7 @@
 # DIAGRAMA DE CLASES APLICACIÓN DE GESTIÓN DE DRONES
 ### Cuarto diagrama UML (actividad 5)
 
-<img width="1644" height="2092" alt="UMLL drawio" src="https://github.com/user-attachments/assets/5f3085d5-2ad3-4ffc-8559-2384b3a02141" />
+<img width="1000" height="1273" alt="UMLL drawio" src="https://github.com/user-attachments/assets/5f3085d5-2ad3-4ffc-8559-2384b3a02141" />
 
 ### Tercer diagrama UML
 <img width="1430" height="1577" alt="Diagrama uml 3 drawio" src="https://github.com/user-attachments/assets/dda66184-114b-46ff-8f03-65f40ad7bfa9" />
