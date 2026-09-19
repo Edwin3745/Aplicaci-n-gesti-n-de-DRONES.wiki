@@ -2,7 +2,7 @@
 
 ### Quinto diagrama UML (actividad 6)
 
-<img width="1000" height="1273" alt="as drawio" src="https://github.com/user-attachments/assets/d6d1e023-1f3f-4d0f-9e36-aadf7578187b" />
+<img width="1000" height="823" alt="as drawio" src="https://github.com/user-attachments/assets/ba5729f2-3ea2-4605-bcee-7416478b27e2" />
 
 ### Cuarto diagrama UML (actividad 5)
 
